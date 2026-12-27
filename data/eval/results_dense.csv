@@ -1,0 +1,48 @@
+id,type,gold_rank,question
+q001,factual,1,"What is the role of a device driver, and how does it relate to the dev"
+q002,factual,1,How does an I/O device get the CPU's attention when it has finished it
+q003,factual,3,What information does the operating system keep about each process so 
+q004,factual,1,"What do threads of the same process share, and what does each thread k"
+q005,factual,3,What happens to a running process that has to wait for an I/O operatio
+q006,factual,1,What exactly happens when the CPU switches from running one process to
+q007,factual,2,"What are the two basic models processes can use to exchange data, and "
+q008,factual,,How can each thread keep a private copy of data when all threads in a 
+q009,factual,4,Which component actually gives the CPU to the process the scheduler pi
+q010,factual,1,"Under what circumstances can a CPU-scheduling decision be made, and wh"
+q011,example,2,"Three processes arrive at time 0 with CPU bursts of 24, 3 and 3 ms, an"
+q012,factual,1,Why can one long CPU-bound job make everything behind it wait a long t
+q013,factual,6,What properties must a mechanism guarantee so that cooperating process
+q014,factual,2,"Which hardware instructions does the book describe for building locks,"
+q015,factual,1,How does a monitor keep two threads from running its procedures at the
+q016,factual,1,In the problem where a producer fills a fixed-size buffer and a consum
+q017,factual,7,Which four conditions must all hold at the same time for processes to 
+q018,multi,1,"What are the two kinds of wasted memory space the book describes, and "
+q019,factual,1,"How does paging let a process occupy non-contiguous physical memory, a"
+q020,factual,1,"When a process requests resources that have several instances, how doe"
+q021,factual,7,How can a system run more processes than fit in physical memory by mov
+q022,factual,1,What steps does the OS take when a process touches a page that is only
+q023,factual,3,"Why can creating a child process be cheap even for a big parent, and w"
+q024,factual,1,"When a page fault happens and no frame is free, what does the OS do, a"
+q025,factual,1,Why must some pages that are used for I/O be kept from being replaced?
+q026,example,1,A disk head is at cylinder 53 and the pending requests are for cylinde
+q027,factual,1,How do hypervisors built into firmware or the OS differ from ones that
+q028,factual,1,How does Linux's default scheduler share CPU time fairly instead of gi
+q031,factual,1,Why would a system use DMA instead of having the CPU copy data a byte 
+q032,factual,1,What does the OS record when a process opens a file so that later read
+q033,factual,1,How does a hash-table directory speed up file lookups compared with a 
+q034,factual,3,Why does storing a file as a chain of scattered blocks avoid wasted ho
+q035,factual,1,How can an attacker make a program run their own code by sending it in
+q036,factual,,Why should a program or user be given only the access it needs for its
+q037,figure,,"Which states can a process be in, and which transitions move it betwee"
+q038,example,1,"For the reference string 1,2,3,4,1,2,5,1,2,3,4,5 under FIFO replacemen"
+q039,example,1,In the book's snapshot with five processes P0 to P4 and resource types
+q040,example,1,"In the real-time example with two periodic processes, why does P2 keep"
+q041,factual,1,"When a system call needs more parameters than there are registers, how"
+q042,factual,1,What are the main reasons for building a system out of several connect
+q043,factual,4,What is the job of the hardware-abstraction layer in Windows?
+q044,figure,4,"In the picture of a process in memory, which regions does a process ha"
+q045,multi,2,"How does a wait-for graph relate to a resource-allocation graph, and w"
+q046,multi,1,"What is busy waiting, and how does a semaphore implementation avoid wa"
+q047,cross,2,What is the difference between competing for the CPU among the threads
+q048,cross,8,Why is a single page fault so much more expensive than a normal memory
+q049,cross,4,How does the hardware let the OS stop user programs from executing pri
